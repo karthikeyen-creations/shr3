@@ -1,0 +1,140 @@
+Voice 1: ...thinking like, right now I'm thinking like, um... why it is, uh... what did you do?
+Voice 2: Uh...
+Voice 1: We can't keep on adding slides, right? So maybe not more than three, four slides, right? What do you think?
+Voice 2: Uh, yeah. He said about, um, 10 to 15 minutes, right?
+Voice 1: Yeah. So each slide, if you take, uh, three to four—three minutes or so—max is five minutes. Hmm. Right? Max is five slides. So how do we start? What do we start with? That's the first question, right? Um... Hmm. I should be given like a first we can say that, um, only this particular functionality is... has been planned to be migrated and, uh... for right now, should we explain that or they would have been aware of that?
+Voice 2: Yeah, I think that should work. You should tell them that, right? You know how the whole thing works, so as they know, I think they are already in the loop, right? Hmm-hmm. No, not... Okay, maybe not in presentation, but at least we can tell like one or two minutes, one minute at least.
+Voice 1: Actually, what we can do is we can keep hidden slides, uh, with a small representation of the current and, uh, um, like, uh, what is it, the assets and mainframe and, uh, um, the planned, uh, installation. We can keep them as small icons and if at all needed, we can click them and explain. Else, we can just, uh, mention it in a like a five or 10 seconds and move on.
+Voice 2: Yeah, that's what I was thinking. So we keep them as hidden slides. Uh, we can click them and op- open it, uh, if at if at all not coming out of the slide, I mean, um, uh, morphing, I believe. Uh, I think there is an option to morph. Yeah. Uh, we can do that. Okay, so if we are only in this position, what do we expect? Then, uh, so you know, the first thing is, I want to look at is, uh... Okay. So, like, you know, where are what is happening right now currently? Where are we? That's maybe the one we should worry about.
+Voice 1: Yeah. What is the actual plan and which part of the plan we are...
+Voice 2: Yeah, we know what what was the plan and how far we are from that plan, right?
+Voice 1: Yeah. And, uh, are there any impediments or blockers in the current path right as of now? Like it will be in a flow, right, uh, so... and, uh, we can say these are the, um, blockers we faced...
+Voice 2: I don't want to put blockers in first five minutes.
+Voice 1: Oh, okay.
+Voice 2: I don't I don't want to put blockers in the first five minutes, right? Okay. It doesn't look good—the starting of with the blockers. Okay, okay. Um... Okay. Um... maybe... Give me a second, I'll pause. No issue. Okay. All right, if you have a doubt, I can explain. I don't have a clue about that. Oh, okay. No problem. That is my thought, you know. Okay, okay. Hmm. Hmm. Yeah, I think maybe we should give a little five, 10...
+Voice 1: But, uh, yeah, if we want to go to the learnings, we have to say about the blockers, right?
+Voice 2: No, I'm thinking like, you know, first 10 to 15 seconds needs to be good. Uh, like a 30 seconds, let's say. Uh... How's all... You know, I'll be honest and thoughtful. Um... Okay, so how did we approach this modernization effort? Maybe that's what we have to tell. Put everything in one slide.
+Voice 1: Okay.
+Voice 2: Uh, saying like how did we start? We started looking at, uh, how the, uh, mainframe... how the... process itself. Started analyzing different, um, functions and functionalities of how the pricing... I don't know this, like your commission fee, uh, this tier and entitlements, uh, and this. And then, uh, what we found, the underlying thing was, uh, um, basically assets, right? Asset was present here, playing an important role in, uh, all these data elements. Whatever this... how the pricing was given out, asset was playing an important role. So that's why we chose to modernize this household asset. That's it. Okay? Why did you choose it? I'm thinking... What do you say? Aravind?
+Voice 1: Yeah. Underlying source... Uh, can you repeat that, uh, thing like...
+Voice 2: You know, what I'm saying is the first... we started looking at this monolithic app, right? We started analyzing monolithic app.
+Voice 1: Okay.
+Voice 2: And then we started looking at it. We found that this app gives out a commission schedule, fee schedule, it gives out to this tier. It's, you know, your entire, right? So for all these data elements, the main thing, right, what is required is household aggregated asset.
+Voice 1: Okay.
+Voice 2: But in different flavors. Right? So... Oh. You got it, right, Aravind?
+Voice 1: Yeah.
+Voice 2: So, that was the one driving point saying that, okay, if we could modernize this household asset... Okay.
+Voice 1: So the main, um, main carrying element is this aggregation, uh, aggregated part, and if we first bring out this aggregated part into the, uh, uh, microservices, then we can build others around it. Uh, what you're trying to say?
+Voice 2: Yeah, that's what I thought. Okay. Aravind, you're with us? Uh, I just joined. Yeah, I just gave a background. We wanted to—the presentation stuff, right? We just brainstorm like, you know, what we need to, uh, tell. Hmm-hmm. Okay. So, um, what I was telling Karthik was, like, you know, why did we choose to modernize this asset itself? Why not other things? Okay? So, uh, I said that when we started looking at this monolithic app, uh, this monolithic app gave, you know, commission schedules, fee schedules, this tier, entire things, right? Uh, and then we looked at each power to calculate the commission, fee, or this... bottom thing was the household aggregated assets in different flavors. That was the input for these data elements to be given out—like commission schedule, right? So we thought, uh, we will... we'll get three pulls out of like a, uh, we will be kind of pulling out different functionalities out of it. Okay, makes sense? Yes, yes. Okay. Okay. So that's one... Maybe that may be the one slide. What do you think, Karthik?
+Voice 1: Yeah. Like... Maybe we can speak on this in a one—one minute or two minutes.
+Voice 2: Hmm. Yeah, we can, um, uh, say... Do we have the list of functionalities planned for the future or should like we just mention that, uh, other functionalities to be built around, uh, the aggregation?
+Voice 1: No, I mean... Right. So right now that's what I mean aggregation... This is what, right? Okay. All that... Commission schedule we are saying... Uh-huh. The way that we are looking at it, look, the commission schedule, we shouldn't be doing any commission schedule. It should be from who is... who is the actual owner? CAM. CAM is the actual owner. So we can give them the asset. They can calculate commission schedule on their own. We should not be even doing whatever commission schedule is, right?
+Voice 1: Okay.
+Voice 2: That's it. And for the fee schedule also, for the debit card fee schedule, they need assets. So we can provide them the asset. They can take and they can modernize.
+Voice 1: Okay, from... Okay, understood.
+Voice 2: And then how we give that depends, like, you know, if we give it as a API or data updates. I don't know how it...
+Voice 1: Yeah. Uh-huh. So we can—we can mention that or, um, you are just saying, uh, like... not to mention it?
+Voice 2: No, no, let's... that's—that's the first thing, right? I mean... Okay, okay. This why? The reason. Okay. The reason why you looked at this is this and this. Right? Why did you look at this? Uh-huh. Yeah. So the next part is, uh, what all we learned. Okay?
+Voice 1: Okay.
+Voice 2: Uh, first thing is, uh, during analysis phase, what did we do? Uh, during technical phase, what did we do? And then while doing implementation phase, what did we do?
+Voice 1: Analysis, technical, and...
+Voice 2: And also...
+Voice 1: ...prod parallel too, right?
+Voice 2: What is it, Aravind?
+Voice 1: Also the prod parallel we are running—running prod parallel.
+Voice 2: Yeah, yeah, yeah, that's true. That's true. That's what I'm saying, implementation phase. Ah, okay, okay. That's where it comes, right? I want to put all those things in implementation phase. In analysis phase, what did we do? What are the challenges that we faced? And...
+Voice 1: Should we mention about we, uh, leveraged the, uh, IAC Lego Terraform part, those things and all or...
+Voice 2: In technical phase, yes, probably. Yes, we should. Okay. Right? So that's how... why did we choose this path? Why did we choose choose this technical architecture? Okay. What do you think, Aravind? Uh-huh. I think this is what, uh, on broader, I think this is what we should look at, uh... So if you look at analysis...
+Voice 1: Actually, uh, the thing is, uh, uh, you started as a monolithic, right? Like you have—you highlighted it as monolithic at the start, right? So, um, why can't we just mention about the modules which we have covered, something like, um, the extraction part, uh, from the CAM Snowflake, uh, database...
+Voice 2: So that's—that's what... that's what we mean to say, right? Uh-huh, uh-huh. Yeah. That's what—that's... So that's what I'm thinking, like, you know, when we started looking at analysis phase, hmm... uh, the first thing what we see was, like, you know, uh, the feeds that are coming to us. Hmm-hmm, hmm-hmm. Right? Hmm. Now one of the things that we faced was like how do we get those feeds in modernization? Okay. Right? Because...
+Voice 1: What—what I think is, uh, like, uh, the, uh, a block says that it is a extraction part and then a block says it is a ETL part, then another block says, uh, the loading part for, uh, into the, uh, DB. We can—once we click that, um, extraction part, it will, uh, pop up the, uh, next page where it shows, uh, uh, what are the elements in it and if—if needed, if they ask about it, we can explain it, else we—we not explain it. We can just...
+Voice 2: Don't—don't get into too much details. Okay. Let's not get into too much details because... Okay. they will not be focused on it. If they need, yes. If they need, yeah, we can—we can put those in appendix.
+Voice 1: Okay.
+Voice 2: Okay. Okay. All these things we can put in appendix, but yeah, I think when we say analysis, what did we do? How did we start analysis? What—what was needed? And what are the challenges that we faced? Right? So the main challenge was the, you know, following up with the consumers, following up with the people who are producing the data for us. Uh-huh. And they were also—they also did not know how they were using it.
+Voice 1: Okay.
+Voice 2: In case of this brokerage, uh, file, that record history thing that... in case of one big file, right? Uh-huh. Uh, for pricing. So that thing had a way things had—it's a lot of—lot of logic there. Okay? So no one knew. So we had to dig in, we had to dig through it, we had to understand that whole process in completely. Then... okay, then it's okay. These are the things that we need, we didn't get it. Right? So that's when, uh, we found that everything was going to Snowflake. Okay. And then again, in Snowflake, okay, it is coming from Snowflake, so then how do we validate this? Right? How do we validate?
+Voice 1: Validate in the sense we should be mentioned the validation methods.
+Voice 2: No, no, no, no, that's—that's even before—even before your household asset process starts, right? I mean...
+Voice 1: Yeah.
+Voice 2: So I mean, uh, we should make sure that data that is coming out of Snowflake is in sync with whatever is mainframe being used.
+Voice 1: In sync with whatever is in the, uh, in the mainframe. Okay.
+Voice 2: Yeah, that same input has to be given, right, Karthik? Otherwise it cannot work. Right? So we have to work with, uh, record history too. Okay. We had—we had a lot of iterations there. Then... right? Then... Okay, okay. You got it, right? So I mean, uh, mainframe side we are getting... Okay. feeds for monthly market value and daily market value.
+Voice 1: Just not about, uh, what we implemented. Uh, you're just saying how we, uh...
+Voice 2: How we started.
+Voice 1: How we started it and, uh, what made us, uh, like how we procured the data and decided, okay fine, that is—that is the data we need.
+Voice 2: That's the data. Okay. Yeah. Okay. That maybe analysis, uh, that part. So same thing with different feeds, right? Okay. Uh, like FPRS to—to these feeds, like, brokerage feeds. Okay. Um... And then once that data was there, that's when it's like, okay fine, we have this data now. Okay. That's when we said, okay, how do we keep it... how do we make it similar to... how is it going? Mainframe. Okay. Daily processes, we're going to do monthly process. Aravind, that's what we thought, right? Uh-huh. Initially we made sure all our data feeds are fine. Without that, we could not even move. Correct?
+Voice 1: Yep.
+Voice 2: So that's when we said, okay fine, this is the data now we are having, this is what we're getting out from Snowflake, so now what next? How do we handle it? That's when our all this technical thing on the distributed side comes in. Like how did we implement? How did we—how do we choose specific, like you know, IAC Lego, like Lambda, as why did we choose those and what were the problems that we faced and why did we choose those? Did we—did we evaluate something else apart from whatever we are putting in production?
+Voice 1: Okay.
+Voice 2: Aravind, any—any... I think now Aravind can speak. Now he knows. That's when once the... once we got the data feed, then he said, okay fine, we are going in this direction, right? So why did you choose that direction? Why not the other direction? Right, right. And we also... You know, some issues with the timing or something like that. What was that timing... Sometimes the data doesn't show up. Correct. We had to adjust the timing. Yeah, so those things, right? I mean we... Okay. Yeah, even today, fee didn't show. You are mentioning about it or...
+Voice 2: Yeah, then that's... then—then what we said, okay fine, if the files have not come, then we will use—reuse process. Then we can go and fetch the data from previous days.
+Voice 1: Okay.
+Voice 2: Only thing for us was, you know, brokerage data should be present each day, right?
+Voice 1: Yeah.
+Voice 2: Okay. This is what I'm...
+Voice 1: What...
+Voice 2: ...yeah...
+Voice 1: ...what we did to make sure that, uh, happens on a—on each day, brokerage data, or is it right?
+Voice 2: Yeah, that's where—that's where it is. So that's data is important for us. Yeah. That's—that's...
+Voice 1: They will ask the mechanism, right? On what basis we say it is there on a particular day?
+Voice 2: Okay, so that's where, right? I mean that's when you can tell that is that it folks sends us the, uh, notifications each day.
+Voice 1: Yes, yes. Okay. Uh-huh.
+Voice 2: And then once the notification kicks in, that's when we pick up our query, executes, builds the file... similar to on the mainframe, adding your monthly market value and the daily market value but for calculation.
+Voice 1: Yeah. Right?
+Voice 2: Yeah. Uh-huh. Yeah. Think through these lines, uh, Aravind. I think just put it to we'll see or just put in the notes.
+Voice 1: Okay.
+Voice 2: Uh, whatever we think and then we can run it through AI and see how it comes out.
+Voice 1: After this, um, what we can say?
+Voice 2: Okay, so that... yeah.
+Voice 1: I'm just taking short notes. I'll—I'll—I'll create a, uh, like a write-up or something like for each, uh, screen alone, like we can develop on top of it.
+Voice 2: Yeah, yeah, yeah, makes sense. So Aravind, now—now—now you tell me like, uh, what are the things that we did? So we got the feeds now, right? So what are the challenges that we faced? And why did we choose particular infrastructure? Why didn't we choose IAC Lego? Why not other things? Right? Uh-huh. Right, right.
+Voice 1: So to be... yeah, for IAC Lego, right, um, some of the advantages are that, um, we can install anytime, right? So it's very flexible and convenient.
+Voice 2: Uh, okay. So I mean we should—we should portray it this as, you know, I mean if someone else is doing similar, uh, project, they can follow this path.
+Voice 1: Yeah. And IAC Lego will do most of the, um, infrastructure creation. So it's not much work for the app teams. Hmm-hmm, hmm-hmm.
+Voice 2: Okay. So those—those are some benefits.
+Voice 1: It—it—it makes the, um, infrastructure as code, uh, much, uh, simpler. Right? Oh, okay. You mean—you mean in that sense. Uh-huh. As—as—as whatever we mention in the, uh, templates or configuration files, it will be further, um, expanded in the back end during the pipeline process and it will install it based on those inputs. Right?
+Voice 1: Okay.
+Voice 2: And also we have to see like, you know, we involved the architects, data architects, solution architects, right? So, uh, we also looked at, uh, your, uh, disaster recovery stuff. What do we do in case of disaster recovery? All those things. How did we arrive at saying, okay, this is this tier two... tier two application, right?
+Voice 1: Yep.
+Voice 2: And then, yeah, we just mention that because we did work with architects. So they give us some inputs. That was, uh, lot of conversation happened. So that is one of, you know, I mean, maybe that conversations could have been a little bit... in a much faster and then like why it took long time? Is it because, you know, we didn't have those patterns at the time or, you know, we were figuring out the new patterns or what not? Right? I don't know. Right?
+Voice 1: Okay, got it.
+Voice 2: So, and then once we started building, uh, Aravind, anything else that we have to say while we did this infrastructure we made use of, right? And then, um, what was the learnings during this time? This notifications... SNS notifications, lot of things were new to us, right, Aravind? Uh-huh. We might have to mention those things, right?
+Voice 1: Uh-huh.
+Voice 2: I remember that, uh, you know, that SNS notifications you—you were like, you know, figuring out what to do, how to do, and all those things. Right? That's a learning for us. So that can be, you know, kind of... So we can—we can tell other folks who are doing this, okay, you can use this SNS notifications. Something like that. Uh-huh. Yeah. So what else do you know? What—what else do you remember?
+Voice 1: Uh, yeah, go ahead. Should we try to mention AI, how we tried to use it?
+Voice 2: Yeah, we should definitely mention that. I mean, during this entire code development, we did use complete AI, right? And Copilot was extensively used. Uh-huh, uh-huh. I don't think we wrote a single piece of line or so. Not even a single line of code. We—we used to, then we stopped. Yeah. I don't think that's—that's—I don't think, you know... 50% of the code is written by Copilot only. Uh-huh. It's true. Um, what else?
+Voice 1: I think if we mentioned this one, they will ask about test cases for each part.
+Voice 2: What do you mean?
+Voice 1: Oh, like, uh, uh, if we say, uh, we didn't touch and do any line of codes in—everything done by Copilot, they'll ask how you confirmed it is working fine or not. The test cases we have to give—on what basis we confirmed it is working fine. Those we have to mention, right? Yeah.
+Voice 2: Yeah, I see. So we can tell that, you know, the data input itself was not generated with Copilot.
+Voice 1: I think we can mention about the prod parallel which we run and, uh, comparing with the mainframe. That's how we—we were... on a—on a low level, we did, uh, uh, unit testings and on a high level, uh, we did end-to-end and compared it with the mainframe on a daily basis for these many months and, uh, we found, uh, data discrepancies so-so-so, then we can go there.
+Voice 2: Yeah, yeah, I think that is good. Okay. I think we have sufficient. So just put that. Okay? Some other—some more inputs from Aravind if he wants. Again we'll meet and we'll see.
+Voice 1: Okay, okay.
+Voice 2: What do you think, Aravind? What does it look now?
+Voice 1: Yeah, looks better.
+Voice 2: Okay, I think we're... this... That we have to tell a story, guys. I mean... Uh-huh. Give me a second. I'll do a quick... Okay.
+Voice 1: Yeah, fine. I'll—I'll just, uh, share a...
+Voice 2: I think...
+Voice 1: ...MD file or something, um, with, uh...
+Voice 2: Yeah, it should be like—it should be like a story, Karthik. Yeah. No one will—no one will remember...
+Voice 1: Ah, understood.
+Voice 2: ...details. What we are doing... We have to tell the story. Otherwise... Hmm-hmm-hmm-hmm-hmm.
+Voice 1: Yeah, that's why I'm—I'm mentioning like we can go from here to there, here to there. Okay.
+Voice 2: Yeah, how it—how it—how it is going to impact. Okay. What we have done, how is it going to help them? That's—that everyone will be looking at that only. Yeah. That's what matters. Okay. Okay. Aravind, I will ping you. I need your help on Git installation and that Copilot. Aravind, when will you be free?
+Voice 1: I'm free now, I'm free now.
+Voice 2: You're free now? Okay, then I'll turn on my laptop. I'll turn on my laptop and then I'll ping you, okay?
+Voice 1: Okay, okay.
+Voice 2: Thank you, thank you.
+Voice 1: What is the Git installation in Copilot?
+Voice 2: Ah, uh, Git installation... I got a new laptop, uh...
+Voice 1: Oh, okay.
+Voice 2: ...Karthik. So old laptop has all those Git done, everything.
+Voice 1: Okay, okay, okay.
+Voice 2: This one I'm... it'll be good to...
+Voice 1: Okay, okay, understood, understood. Oh.
+Voice 2: ...set it up.
+Voice 1: Yeah, yeah, yeah. Two months ago my laptop was replaced and I did everything from the top. I understood.
+Voice 2: Okay, then you know it, right?
+Voice 1: Yeah, yeah, yeah.
+Voice 2: Okay, then. That's what happened. Let's see what Aravind says. Okay?
+Voice 1: Okay, yeah. Thanks, thanks. Bye.
