@@ -1,0 +1,163 @@
+Voice 1: Which meeting?
+Voice 2: The walkthrough.
+Voice 1: Oh. Okay. Uh, okay. Karthik, I mean, you know, I couldn't find the slot, Karthik, where the team and everyone...
+Voice 3: Okay. No problem.
+Voice 1: Yeah. Yeah, yeah, yeah. No, but, uh, let's see. Um, I will make sure that I mean your involvement, the level of your involvement in the, you know, modernization. So, that, that is, that is very clear to everybody. Don't worry. Um, but yeah, I, I want everybody, but even actually Divana also will be out of office that week. So I think we might miss Divana also. So, let me share my screen, right? So... The presentation is little bit fancy. I don't know, see, and guys, I mean like, uh, he, he, he made it and then nobody, nobody... Did anybody say anything? I mean, how is it? Did anybody got a chance?
+Voice 3: It's not like we need to present that and all, but it has all the details in it with four main slides, and if at all needed, we can go inside and explain the others. Actually, if you download it and open it, it will be easy. The full screen you can...
+Voice 1: Okay. Where is that? Where did it go? Don't... Let's see. Is it in the downloads? No, HTML... Let's look. Maybe it's... Did you get a chance to look at it, Aravind?
+Voice 2: Yeah, yeah.
+Voice 1: Any comments?
+Voice 2: I added some... He created a OneNote thing and so I added my stuff there. I wasn't sure how to add it to a slide.
+Voice 1: Oh, there is a OneNote... What is this? Yeah, based on the discussion on this... No, but after this, did you have any comments? Like that is the... Okay, so let's take a look, right? Um, I think if he wanted to do this way, I'm fine with it. But, uh, my worry is, um, talking points. When you are when you are talking, right, you should not miss some of the important... I mean, I mean, how you guys are going to make sure you have those points? When you are going to spell this, that out...
+Voice 3: We can update them in the notes also. It's, um, like, uh, we can rehearse it.
+Voice 1: How, how, how good... There is like notes...
+Voice 3: At the bottom.
+Voice 1: Press "N"? Like where? In which...
+Voice 3: Just "N" at the bottom, right side of the bottom. Yeah.
+Voice 1: Oh, got it, got it.
+Voice 3: Okay. It's just a suggestion. We can update it as we evolve, like discuss and change.
+Voice 1: No, but just these notes, I mean, when you click on this only you are able to see, right? I mean, see, when you are presenting, right...
+Voice 3: Yeah.
+Voice 1: ...you are not supposed to...
+Voice 3: Yeah, we can't... At that time, we can't. Yeah.
+Voice 1: Okay? Okay, click on that commission thing. Yeah. Okay, got it. Yeah, this is good. I think... But there are still some...
+Voice 3: It's not like we need to open and show everything, uh, like that. If a situation arises, if they ask a query or something, then we can open it and show. Like even if you click the household aggregated asset, it will also explain what is actually happening.
+Voice 1: Okay. Yeah, this is good. Okay, got it.
+Voice 3: Every part will be having a story there, but no need to waste our time if the audience doesn't need it.
+Voice 1: Yeah, yeah, I think I see... I think one thing is, uh, what is the discussion on the detail on demand? What does...
+Voice 3: No, no, those are for my understanding. If any changes are going to be made, I need to go and see there and make the changes. Uh, the final draft won't have these things and all.
+Voice 1: Got it, got it.
+Voice 3: Those sideline notes and the bottom timer, those and all won't be there.
+Voice 1: Yes, some things need to come from team and all, those things. Okay, okay. Okay. So Karthik, I mean, what is the prompt you have used? I mean, how you have actually... Are you in front of the system or you are out?
+Voice 3: No, no, I'm in front of the system only.
+Voice 1: Okay, okay. So I think I mean in a way, I mean, so that is what my point was. I mean, if you guys are all good with it, then I'm fine, okay? Um, I don't want to overspend on this, like, you know, how we are going to present it and all, right? If it is broken in a better way, and this is the way, I mean, it is this absolutely represents the level of work what we did, I'm good, okay? All I wanted to make sure is we should be able to timebox it, right? The way actually we are presenting. Maybe can we do that Monday morning? Should we do that on Monday morning? Or...
+Voice 2: That's two, I think... Yeah, I think we need to do it before...
+Voice 3: Even here, all the parts are... you can open and explain if it is needed. We can consider that while timeboxing it.
+Voice 1: Yeah, yeah. I think it's nothing new, I mean, we all can...
+Voice 3: Yeah, we all we know those things.
+Voice 1: Right, right, right. So, so Monday or Thursday? Which day you guys... So Monday if we do it, then if there is any correction and all, we should be able to do it, right?
+Voice 3: Yeah, yeah. That's... We can do...
+Voice 1: There shouldn't be any correction, I would say. It's just only time-checking, how who is going to speak what and all, right? So, Divana will not be there, Karthik will not be there. So, that leaves me and you and Aravind, right? So... See, I think I'll actually kick off, right? Um, and then, you know, I think, yeah, this, this, this maybe... Uh... So the last slide and the first slide, I'll take care of it.
+Voice 3: Even the fourth slide I have to update it based on the detailed feedbacks and all. The fourth slide, the next one.
+Voice 1: Oh, okay. Is this one? This one?
+Voice 3: No, the next one. This one actually has the details of what others can learn. This is just for the last... yeah, yeah, this one. Here the production parallel, end-to-end, unit test are there, right? So these, if you open these, it will have some data whether we should supply the actual timings which took for the parallel testing right now, how much time it is taking. Should we...
+Voice 1: It starts from here.
+Voice 3: Yeah. How we decided whether it is actually as expected or not, whether we have to supply the result or not, those things we need to decide. I'll update it based on the...
+Voice 1: Technically the confidence level, that's what you're saying. I mean, you know, how we...
+Voice 3: Yeah, actual time taken, how much time it is taking right now.
+Voice 1: Right, right. I think those, see, those things calling out is very important, Karthik, because we identified a lot of issues as part of the production parallel itself, right? But before going to the production parallel itself, as part of the end-to-end runs itself, we have copied the data into this one, right?
+Voice 3: Yeah.
+Voice 1: QA environment, and we ensure that, you know, the data is accurate, correct? But that itself... I think for this slide, the page which we maintained for the prod parallel testing itself actually gives good information, right? What exactly we missed to... we identified only on the prod parallel, not on the end-to-end.
+Voice 3: Okay.
+Voice 1: You know what I'm saying?
+Voice 3: Yeah. Yeah, we identified the access issues, those things and all we came to...
+Voice 1: So prod parallel, prod parallel, prod parallel actually should list out, um, list out all the issues which we found out from that page itself, Karthik. Okay? That is important. When we click on this, right, actually that information should be displayed here.
+Voice 3: Understood.
+Voice 1: And then what is the time frame, I mean, you know, how long we ran?
+Voice 3: Okay.
+Voice 1: And what is the day we got, you know, we ourselves convinced that okay, we are good now?
+Voice 3: Okay.
+Voice 1: And then how prod parallel actually helped us to come up with the reporting and observability metrics and everything also, right? It is just not only the data comparison, right? We did a lot around that.
+Voice 3: Yeah, we did it.
+Voice 1: And as part of the prod parallel itself actually improved the timing also, correct?
+Voice 3: Yeah.
+Voice 1: Right? So these are the list of things, right? Data, data accuracy is the first thing. And then how we were able to improve the, you know, execution time, right? The cloud cost optimization. And the third one is more of an observability, you know, around each and every module. Okay? One more thing is like, uh, much good data—not good data, what is it—much, much more recent data on the cloud side. Meaning, like, see, mainframe still thinks a old household...
+Voice 3: Uh, there are actually the improvements, basically improvements, right?
+Voice 1: So we, I mean, you know, eventually as part of the data accuracy itself, I mean, we always thought the source of the truth is mainframe, but that itself is actually kind of not accurate.
+Voice 3: Yeah.
+Voice 1: Those things need to be called out, what exactly is better in the cloud.
+Voice 3: Okay.
+Voice 1: Okay? Compared to the mainframe. Right? Those also need to be called out. So I will work with you on that, Karthik. Okay?
+Voice 3: Okay.
+Voice 1: Yeah, so let's not miss the points, okay?
+Voice 3: Yeah, sure, sure. It's not like it will take so much of effort.
+Voice 1: Capture it, just capture it and you know, send it in this one.
+Voice 3: Yeah, any changes it might be, it won't take so much of effort and all. Like already all the data needed are as it's there as documents and logs, progresses. So whatever changes you ask to do, the Copilot is going to do it. So no need to worry about whether it will take too much of reworks and all.
+Voice 1: Got it, got it. No, that's fine. How do you, Aravind... Perfect.
+Voice 3: If... What is it?
+Voice 1: What is the... I mean we'll go there, we'll go there. Yeah, that is important. Um, so I don't want to repeat the information, that is also one of the key, okay? So this is the starting point, correct?
+Voice 3: Yeah. It is like a contents page, what we are going to cover in this slide, these four slides, the next four slides.
+Voice 1: Okay, got it, got it. Yeah, okay. So I think, okay, this is good. Okay, so repeatable path and the confidence. Okay, so this is what exactly is trying to say. I mean, it doesn't have anything. Why assets choose and use the shared dependency as the boundary? So what are we trying to say? I mean, why we focused on modernizing the household asset only? What are the things...
+Voice 3: Why we chose the asset aggregation part alone to be modernized and build around it.
+Voice 1: Understand, understand input. Okay, understand the input is what the mainframe input means, what are different feeds that we got. Okay, repeatable path. What is the repeatable path?
+Voice 3: Um, we used IAC Lego, why we choose IAC Lego, why we choose a Glue, Lambda, those things, how we can like build on top of it, like add the microservices to it and no need to rework the whole end-to-end. Something like that.
+Voice 1: No, I think that should have a different...
+Voice 3: Okay. Okay. Yeah, we can change it.
+Voice 1: People are mistaking...
+Voice 3: Yeah, we can rename the topic something else. Actually, the third slide will explain what is happening in the current modernized state. I think... And the fourth...
+Voice 1: Yeah, I mean I would say design, design with the design with the cloud, you know, the design with the platform offering, right?
+Voice 3: Okay.
+Voice 1: That is what is important. But what is the title actually we can put?
+Voice 3: If you see the third slide, we can come up with some...
+Voice 1: No, I think, see, understanding the input is fine. See, these are all "why assets" and "understand the input" is more of requirements. Okay? Both combined as a requirement, technical. Okay? And now when it comes to the third, it is more of a design.
+Voice 3: Yeah.
+Voice 1: Design and development, basically. Okay? And the last part is the confidence. Testing, accuracy. Right? You know what I'm saying? So I think we need to, um... So "why assets" and "understand the..." I think understanding the input and at the same time the designing and the development and the deployment comes into the more of a together. Because when you understand the input, input is, input is more of a...
+Voice 3: Actually, Sunil suggested like telling a story of what are the things we did to decide, "Okay, these are the actual inputs we require." So that second slide says those details.
+Voice 1: No, no, no, see.
+Voice 3: Okay.
+Voice 1: First of all, assets, right? Assets, when you select the boundary, the boundary itself will tell you what input you need.
+Voice 3: Okay.
+Voice 1: Okay? That is simple, right? When you limit the boundary, you will get to know the input. But what happens is when you design, how you are going to get that input is a deriving factor for the design.
+Voice 3: Yeah.
+Voice 1: If the input someone is giving, you know, just dropping a file, that is a different design. If you are going to interact with the record history, that's a different design, right? Or you are pulling the data from the database, that is a different design. So the source matters when you are designing the solution.
+Voice 3: Okay, okay.
+Voice 1: Okay? So I would say the boundary itself defines what is the input for it.
+Voice 3: Okay.
+Voice 1: You don't need to call the input separately. If you guys are with me... So I think I would say, um, let me see first. You know, this is the first, right?
+Voice 3: Yeah, this is the first.
+Voice 1: This is first, okay. Trace legacy use, confirm sources, align semantics, validate feeds. I think, see, what you did is, um... I think these things, right, Karthik...
+Voice 3: Yeah.
+Voice 1: These, I mean, validating feeds and all, it is a part of the design itself. Okay? And then build repeatable, readiness aware cloud path, okay. Um...
+Voice 3: We can change this topic like say it some other way.
+Voice 1: Right, right. I think here itself, right, the acquire and validate, here itself you can start saying that how you are validating.
+Voice 3: Oh no, this is the pre-process validation. That if you click that, you can see. That is pre-processing, before aggregation what we validate. It says it will acquire it, then it will have a gate and then it will trigger the aggregation. So aggregation part will do its part afterwards.
+Voice 1: Yeah, okay. Now what I'm trying to say is actually we should actually get rid of this, I mean, that's what I'm trying to say. We should combine...
+Voice 3: First and second?
+Voice 1: I think this first is okay, but the second is something actually which I'm not like... The input, right? Input, see directly I don't think we need to have a separate thing for this.
+Voice 3: Okay.
+Voice 1: See, when we wanted to... we selected what exactly we wanted to modernize, right? And then, um, I think when we are trying to... Okay. Feed validation, output reconciliation, okay. So this is... What do you guys think, I mean like, you know...
+Voice 3: If you click the trace, you will know what it actually tries to say, like what we did for the... like, what is it? We started working on the monolith and yeah. So... It's a part of the design as you mentioned, but...
+Voice 1: Yeah, it should... yeah. I think maybe, maybe the wording is actually throwing me off.
+Voice 3: Okay.
+Voice 1: The word needs to be a little bit different. It is not just a input. Um, I think I would say... I think I would, I would, I would change that in a way like "modernized data sources", I would say.
+Voice 3: Yeah, sure. Um, like today... Yeah, today and tomorrow whatever changes are there, if we can list it and...
+Voice 1: What I'm suggesting is instead of saying "understanding input", identify, modernize, you know, sources.
+Voice 3: Okay.
+Voice 1: Yeah, right? Yeah, so that you shrink... you shrink whichever the better wording you can come up with. Okay, rather than saying that "understanding input".
+Voice 3: Oh, okay.
+Voice 1: "Available modernized data sources." That is what we are trying to look at it.
+Voice 3: Okay.
+Voice 1: Right? Once we find out the data sources, then after that this is going to be not a repeatable path, this is going to be a design and the deployment or the development, whatever the word.
+Voice 3: Okay.
+Voice 1: So, right? And this confidence is fine. Okay?
+Voice 3: Okay.
+Voice 1: Yeah. Um, and then, uh, so this one, as I said, you... I mean, this is good, these pillars are good, but when it comes to unit test, I mean, you know, did we start with a unit test? Is it a... what are we trying to say? Is it a more of a component level test? I mean...
+Voice 3: Yeah, unit test is whichever integral part we made changes, we tested it, right? We didn't start with end-to-end at the beginning. We first... Each and every job we tested. Yeah. It's not like... yeah.
+Voice 1: Date feed, is the date feed Lambda working, is Glue working... I would say rather than actually calling it as a unit test, I mean, I would say the component level test.
+Voice 3: Okay.
+Voice 1: Okay. Unit test is within a component also you will be trying to test the specific piece of code. You know what I'm saying?
+Voice 3: Okay.
+Voice 1: Right. The wording matters a lot, guys. I mean like when you're presenting, right? Okay. So, okay. Um, the next thing is I wanted to... Yeah, so I don't know whether how much you guys are following up on this. So, Karthik, you... So let me show you why I'm asking that question, right? I wanted to make sure the... Uh, let me show you this, right? Uh... Yeah, so here... So if you see, this is the next topic which we are going to present, okay?
+Voice 3: Okay.
+Voice 1: So what is actually done, you know, what is pending and everything we are going to present it, okay?
+Voice 3: Okay.
+Voice 1: So I wanted to actually prepare the same way what, I mean, you are doing it for this also.
+Voice 3: Okay, okay.
+Voice 1: So now show me the prompt you have used to come up with this.
+Voice 3: Okay. Um, okay, I'll share the screen then.
+Voice 1: So that I don't want to I don't want to like...
+Voice 3: Yeah, yeah, I get it.
+Voice 1: ...screens and everything, right? We can continue...
+Voice 3: Actually, it started a month ago. Uh, I'll just show you what I did step-by-step. Instead of... Yeah, I'll share the documents also, but I'll show you before... That screen is visible, right?
+Voice 1: Yeah, yeah, yeah. The VS Code only, right?
+Voice 3: Yeah, yeah, VS Code. So where it started was, okay, September, what happened, I started working on documenting the components. Each and every integral component. So it just documented what each component does.
+Voice 1: Okay.
+Voice 3: So as an integral, each and every single component, what it does, it will just have all the main points everywhere, and then I created something like... for us to view HTML will be easy, right? So I just created those things for our sake. Like for my sake, to understand it whenever it's needed, so I can open and see that. Later what happened, I did the same for database side also, and as a whole thing, I have like for each and every component, I created an MD file, like what needs to be concentrated and what needs to be like it has to document it for in future if anything needs to be referred back for any other work, something like that. So that part happened a month ago, at September end. Actually, I used it for completing the remaining tokens, nothing else. I didn't intend to do it for some purpose and all. There were remaining like 500 or 1,000 tokens were there, so I used this, used it, spent it for that purpose, nothing else. After that, here I started... So what I did, I created like I just what we spoke on Friday, I just typed everything and gathered all the data there, and created an input for it, and gave that input and asked it to create to come up with a plan, extraction plan. Like what details can be extracted from the documentation which happened a month ago. I asked it to...
+Voice 1: Yeah, I mean, we are being kicked out. So maybe I'll set up some time, okay?
+Voice 3: Yeah, sure, sure, sure.
+Voice 1: Yeah, okay.
+Voice 3: 9:00 to 9:30.
+Background Voices (Tamil):
+  Speaker A: Hey, is that a banana or a raw plantain?
+  Speaker B: Don't want the ripe banana, mom. Do you want the raw plantain, mom? Don't want the raw plantain, keep it aside.
+  Speaker C: Hey, move aside a bit, I'm taking a video.
